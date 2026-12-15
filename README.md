@@ -130,7 +130,7 @@ La base de datos de la Parte II es la de la **aplicación** (normalizada). Para 
 
 ### Cómo reproducirlo
 
-1. Poned vuestro ID en la variable `PROYECTO` del notebook `03_Shoppy_BigQuery.ipynb`.
+1. Poned el ID del proyecto en la variable `PROYECTO` del notebook `03_Shoppy_BigQuery.ipynb`.
 2. Ejecutad el notebook de arriba abajo. La primera vez se abre el navegador para iniciar sesión con vuestra cuenta de Google (no se guardan claves en el repositorio).
 
 ---
