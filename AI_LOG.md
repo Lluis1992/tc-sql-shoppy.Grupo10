@@ -2,7 +2,7 @@
 
 Este registro no cuenta para la nota. Sirve para ver dónde vais solos y dónde os apoyáis. Si no habéis usado IA en una parte, dejad el nivel en 0: también es un dato útil.
 
-**Grupo:** (nombres)
+**Grupo 10:** Lluís, Sebastián y Dario
 
 **Herramientas usadas:** (ChatGPT, Claude, Gemini, Copilot, el asistente de BigQuery... o ninguna)
 
@@ -14,7 +14,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 
 | Parte | Quién la ha llevado | Nivel de IA (0-3) | Nº de prompts | ¿Lo podríais repetir sin IA? (sí / en parte / no) |
 |---|---|---|---|---|
-| I · Murder Mystery | | | | |
+| I · Murder Mystery | Lluís | 1 | 1 | en parte |
 | II · Diseño del modelo | Sebastián | 3 | 2 | en parte |
 | II · Esquema SQL | Sebastián | 3 | 2 | en parte |
 | II · Datos sintéticos y tests | Dario | 1 | 1 | en parte|
@@ -24,14 +24,15 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 
 Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 
-### Parte X · Prompt 1
+### Parte I · Prompt 1
 
-- **Objetivo:** qué queríais resolver.
-- **Prompt:** copiadlo tal cual.
-- **Respuesta relevante:** la parte que usasteis, resumida.
-- **Cambios:** qué modificasteis y por qué.
-- **Comprobación:** cómo verificasteis que funcionaba (un test de calidad, un cálculo a mano, el coste en BigQuery…).
-- **Decisión propia:** qué decidisteis vosotros.
+- **Objetivo:** ver si el código estaba optimizado y se podía obtener la resolución del asesinato en una sola consulta.
+- **Herramienta:** Claude
+- **Prompt:** Teniendo en cuenta las siguientes consultas que he realizado para la obtención de los culpables crees que es factible obtener las respuesta en una sola query? 
+- **Respuesta relevante:** No veo factible obtener en una sola consulta de SQL los culpables del ejericio planteado. Ten en cuenta que según lo establecido en el enunciado no tienes el expediente policial y debes buscarlo. Eso ya sería una consulta. Si quieres podemos mirar de optimizar tu código para obtener ambos responsables en 3 consultas mejorando así tu ejercicio.
+- **Cambios:** No hice ninguna modificación al respecto
+- **Comprobación:** No aplica
+- **Decisión propia:** No probar con 3 consultas dado que ya había depurado el código. Inicialmente se obtuvo en 15 consultas hasta terminar en las 4 consultas presentadas.
 
 ### Parte II · Prompt 1 (diseño del modelo y esquema SQL)
 
